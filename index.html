@@ -1,0 +1,267 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>NivoSlider + Masonry + Lightbox + jQuery Plugins</title>
+<meta name="description" content="An example of an HTML page with 3 different jQuery plugins and a raw Javascript Date generator.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="images/favicon.ico" rel="shortcut icon" title="SSD LOGO" >
+
+<!--============================ 
+Normalize and HTML5 Boilerplate default CSS styles with some Custom and Hover styles for photogrid. And, Lightbox styles and some pre-made themes for NivoSlider 
+==========================-->
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/lightbox.css" type="text/css">
+<link rel="stylesheet" href="css/nivo-slider.css" type="text/css" media="screen"/>
+	
+<!--============
+These are the different themes for Nivo Slider. But, this page is just using a slightly modified version of the default theme.
+=============-->
+<link rel="stylesheet" href="themes/default/default.css" type="text/css" media="screen"/>
+<link rel="stylesheet" href="themes/light/light.css" type="text/css" media="screen"/>
+<link rel="stylesheet" href="themes/dark/dark.css" type="text/css" media="screen"/>
+<link rel="stylesheet" href="themes/bar/bar.css" type="text/css" media="screen"/>
+
+
+<!--========================== 
+Links to jQuery ver. 1.12.1 core code (online and local) with an older version (1.7.1) of the jQuery core for Masonry.  
+==========================-->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+<script src="js/vendor/jquery-1.12.0.min.js"></script> 
+<script src="js/jquery-1.7.1.min.js"></script>
+
+<!--====================== 
+And, the modernizer JavaScript library linking locally
+=======================-->
+<script src="js/vendor/modernizr-2.8.3.min.js"></script>
+
+<!--============================ 
+Local Links to to specific plugin libraries 
+==========================--> 
+<script src="js/jquery.masonry.min.js"></script> 
+<script src="js/jquery.nivo.slider.js"></script> 
+<script src="js/jquery.nivo.slider.pack.js"></script> 
+<script src="js/lightbox.js"></script> 
+
+</head>
+<body>
+<div id="wrapper">
+  <div class="topbar">
+    <header class="container">
+      <h1>NivoSlider | Masonry | Lightbox | jQuery Plugins</h1>
+    </header>
+  </div>
+  
+  <!-- =========================== NivoSlider ====================== -->
+  
+  <div class="slider-wrapper theme-default">
+    <div id="slider" class="nivoSlider"> 
+		
+		<img src="images/banner5.jpg" alt="Things are looking up." title="Things are looking up." /> 
+		
+		<a href="http://whc.unesco.org/en/list/1339" target="_blank"> 
+			<img src="images/banner2.jpg" alt="Operation Crossroads (Test: Baker) Bikini Atoll, Marshall Islands - July 25, 1946. Click on this image for more info." title="Operation Crossroads (Test: Baker) Bikini Atoll, Marshall Islands - July 25, 1946. Click on this image for more info." />
+		</a>
+		
+		<img src="images/banner6.jpg" alt="Wire Wall" title="The custom bullets and the previous and next pointers have been added to the default theme" />
+		
+		<img src="images/banner7.jpg" alt="Metal Paint" title="Metal Paint" /> 
+		
+		<img src="images/banner8.jpg" alt="Pavement" title="Pavement"/> 
+		
+		<img src="images/banner9.jpg" alt="Pvvement" title="Pavement"/> 
+		
+		<img src="images/banner10.jpg" alt="Getting Up Now" title="Getting Up Now."/> 
+		
+		<img src="images/banner11.jpg" alt="Huh?" title="Huh?"/> 
+		
+		<img src="images/banner12.jpg" alt="Frozen Deserts" title="Frozen Deserts"/> 
+		
+		<img src="images/banner13.jpg" alt="Web Development" title="Web Development" /> 
+		
+		<img src="images/banner14.jpg" alt="Sail the Salish Sea" title="Sail The Salish Sea" /> 
+		
+		<img src="images/banner15.jpg" alt="Captain's Quarters" title="Captain's Quarters" /> 
+		
+		<img src="images/banner16.jpg" alt="Red light + blue light = purple." title="Red light + blue light = purple." /> 
+	  
+	  </div>
+    
+	  <div id="htmlcaption" class="nivo-html-caption">These images are contained in the NivoSlider jQuery plugin developed by <a href="http://www.jqueryscript.net/plus/search.php?keyword=gilbitron" target="_blank">gilbritron</a> 
+	  </div>
+  </div>
+  <!--===================================================================--> 
+  
+  <!--============================= Masonry Photo Grid Section ==================================-->
+  <p class="info">The images below are poster designs by <strong>Stubbsonic Design</strong>. The other images are courtesy of <a href="http://www.jacobvanloon.com/" title="Jacob van Loon" target="_blank"><strong>Jacob van Loon</strong></a> This gallery uses the Masonry jQuery plugin and a custom CSS hover psuedo-class.  Also, by clicking the images the Lightbox jQuery plugin will be triggered.</p>
+  
+<p class="symbol">&spades;</p>
+  
+  <!-- Start of content container -->
+  
+  <div id="content" class="container clearfix">
+	  
+	<div class="item featured"> 
+		<a href="images/poster_designs/JH-CIF_Nov5_final.png" data-lightbox="group1" data-title="17 X 11 Street Poster Design: Jazzholes / Circus In Flames - Live Show- LanaLou's Rock n' Roll Eatery, Vancouver, BC "> 
+			<img src="images/poster_designs/JH-CIF_Nov5_final.png" alt="Click to view" /> 
+		</a> 
+	 </div>
+	  
+    <div class="item"> 
+		<a href="images/poster_designs/ANZA_NOV29_11x17_poster_vertical_final.png" data-lightbox="group1" data-title="11 X 17 Street Poster Design: Dark Dials / Rat Silo / Gun Control - Live Show- ANZA Club, Vancouver, BC "> <img src="images/poster_designs/ANZA_NOV29_11x17_poster_vertical_final.png" alt="Click to view" /> 
+		</a> 
+	</div>
+	  
+    <div class="item"> 
+		<a href="images/poster_designs/marshall_July_28-poster.png" data-lightbox="group1" data-title="11 X 17 Street Poster Design: Marshall - Live Show- Commercial Drive Legion #179, Vancouver, BC "> 
+			<img src="images/poster_designs/marshall_July_28-poster.png" alt="Click to view" /> 
+		</a> 
+	</div>
+    
+    <div class="item"> 
+		<a href="images/poster_designs/D-RAIL_JUL8_11x17_final.png" data-lightbox="group1" data-title="11 X 17 Street Poster Design: D-Rail /  The Electrojets / The Tarleks - Live Show - LanaLou's Rock n' Roll Eatery, Vancouver, BC "> 
+			<img src="images/poster_designs/D-RAIL_JUL8_11x17_final.png" alt="Click to view" /> 
+		</a> 
+	 </div>
+    <div class="item">
+		<a href="images/poster_designs/clashbash_poster11X17.png" data-lightbox="group1" data-title="11 X 17 Street Poster Design: THE CLASH BASH (Clash Tribute)  - Live Show - LanaLou's Rock n' Roll Eatery, Vancouver, BC ">
+			<img src="images/poster_designs/clashbash_poster11X17.png" alt="Click to view" /> 
+		</a> 
+	  </div>
+	<div class="item"> 
+		<a href="images/poster_designs/racket_club_2010.jpeg" data-lightbox="group1" data-title="11 X 17 Street Poster Design: The Mt. Pleasant Racket Club - NYE 2010 - ANZA Club, Vancouver, BC "> 
+			<img src="images/poster_designs/racket_club_2010.jpeg" alt="Click to view" />
+		</a>
+	 </div>
+    
+	  <div class="item"> 
+		  <a href="images/single-1.jpg" data-lightbox="group1" data-title="Bam!"> 
+			  <img src="images/single-1.jpg" alt="Click to view" /> 
+		  </a> 
+	  </div>
+    
+	  <div class="item"> 
+		  <a href="images/single-2.jpg" data-lightbox="group1"> 
+			  <img src="images/single-2.jpg" alt="Click to view" /> 
+		  </a> 
+	  </div>
+    
+	  <div class="item featured">
+		  <a href="images/double-1.jpg" data-lightbox="group1">
+			  <img src="images/double-1.jpg" alt="Click to view" />
+		  </a>
+	  </div>
+    
+	  <div class="item">
+		  <a href="images/single-3.jpg" data-lightbox="group1">
+			  <img src="images/single-3.jpg" alt="Click to view" /> 
+		  </a>
+	  </div>
+    
+	  <div class="item">
+		  <a href="images/single-4.jpg" data-lightbox="group1" data-title="Clink!">
+			  <img src="images/single-4.jpg" alt="Click to view" /> 
+		  </a> 
+	  </div>
+    
+	  <div class="item featured">
+		  <a href="images/double-2.jpg" data-lightbox="group1" data-title="Clank!">
+			  <img src="images/double-2.jpg" alt="Click to view" /> 
+		  </a> 
+	  </div>
+    
+	  <div class="item">
+		  <a href="images/single-5.jpg" data-lightbox="group1">
+			  <img src="images/single-5.jpg" alt="Click to view" /> 
+		  </a>
+	  </div>
+	  
+    <div class="item">
+		<a href="images/single-6.jpg" data-lightbox="group1" data-title="Boo!">
+			<img src="images/single-6.jpg" alt="Click to view" />
+		</a> 
+	 </div>
+    <div class="item">
+		<a href="images/single-7.jpg" data-lightbox="group1" data-title="Clunk!">
+			<img src="images/single-7.jpg" alt="Click to view" />
+		</a>
+	  </div>
+    
+	  <div class="item"> 
+		  <a href="images/single-8.jpg" data-lightbox="group1"> 
+			  <img src="images/single-8.jpg" alt="Click to view" />
+		  </a>
+	  </div>
+    
+	  <div class="item">
+		  <a href="images/single-9.jpg" data-lightbox="group1">
+			  <img src="images/single-9.jpg" alt="Click to view" /> 
+		  </a> 
+	  </div>
+    
+	  <div class="item">
+		  <a href="images/single-9.jpg" data-lightbox="group1">
+			  <img src="images/single-10.jpg" alt="Click to view" />
+		  </a> 
+	  </div>
+  
+	</div>  <!-- End of content container div -->
+  <footer>
+    <p class="footertext">A fixed footer &copy;<span id="year"> </span> Stubbsonic Design &reg;&#8482; </p>
+  </footer>
+</div> <!-- End of Wrapper div -->
+
+<script>
+	var theYear = new Date();
+	document.getElementById("year").innerHTML = theYear.getFullYear();
+</script> 
+<script> 
+
+$(function() {
+
+// NivoSlider trigger and options
+    $(window).load(function() {
+        
+		$('#slider').nivoSlider({
+    effect: 'fade',                 // Specify sets like: 'fold,fade,sliceDown'
+    slices: 15,                     // For slice animations
+    boxCols: 8,                     // For box animations
+    boxRows: 4,                     // For box animations
+    animSpeed: 500,                 // Slide transition speed
+    pauseTime: 8000,                 // How long each slide will show
+    startSlide: 0,                     // Set starting Slide (0 index)
+    directionNav: true,             // Next & Prev navigation
+    controlNav: true,                 // 1,2,3... navigation
+    controlNavThumbs: false,         // Use thumbnails for Control Nav
+    pauseOnHover: true,             // Stop animation while hovering
+    manualAdvance: false,             // Force manual transitions
+    prevText: 'Prev',                 // Prev directionNav text
+    nextText: 'Next',                 // Next directionNav text
+    randomStart: false,             // Start on a random slide
+    beforeChange: function(){},     // Triggers before a slide transition
+    afterChange: function(){},         // Triggers after a slide transition
+    slideshowEnd: function(){},     // Triggers after all slides have been shown
+    lastSlide: function(){},         // Triggers when last slide is shown
+    afterLoad: function(){}         // Triggers when slider has loaded
+});
+    });
+	
+	// Initialize Masonry
+	$('#content').masonry({
+		columnWidth: 50,
+		itemSelector: '.item',
+		isFitWidth: true,
+		isAnimated: !Modernizr.csstransitions
+	}).imagesLoaded(function() {
+		$(this).masonry('reload');
+	});
+	
+});
+
+</script> 
+<!--============================ done. ==========================-->
+</body>
+</html>

@@ -1,0 +1,17 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.item a img {
+	opacity: 0.5;
+	-webkit-transition: opacity .5s ease-in-out, -webkit-transform .5s ease-in-out;
+    -moz-transition: opacity .5s ease-in-out, -moz-transform .5s ease-in-out;
+    -o-transition: opacity .5s ease-in-out, -o-transform .5s ease-in-out;
+    transition: opacity .5s ease-in-out, transform .5s ease-in-out;
+}
+.item a img:hover {
+	opacity: 1;	
+	-webkit-transform: scale(1.05);
+    -moz-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05)
+}
